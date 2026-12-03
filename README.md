@@ -1,4 +1,4 @@
-# Hi, I'm Veena Mandhan 👋
+# Veena Mandhan
 
 [![Email](https://img.shields.io/badge/Email-veenamandhan11@gmail.com-0A66C2?style=flat&logo=gmail&logoColor=white&labelColor=1f1f1f)](mailto:veenamandhan11@gmail.com) &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Veena%20Mandhan-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=1f1f1f)](https://www.linkedin.com/in/veena-mandhan/) &nbsp;
