@@ -27,7 +27,7 @@
 | 2015 | ⭐ The Shining Star | Christ Church College |
 
 <details>
-<summary>➕ More</summary>
+<summary>More</summary>
 
 <br>
 
